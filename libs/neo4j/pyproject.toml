@@ -40,7 +40,7 @@ dependencies = [
 description = "An integration package connecting Neo4j and LangChain"
 name = "langchain-neo4j"
 readme = "README.md"
-requires-python = ">=3.10,<3.15"
+requires-python = ">=3.11"
 version = "0.11.0"
 
 [project.license]
