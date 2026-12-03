@@ -2,6 +2,11 @@
 
 ## Next
 
+### Changed
+
+- Dropped support for Python 3.10; the minimum supported version is now 3.11.
+- Added support for Python 3.15, and CI unit tests now run on Python 3.15.
+
 ## 0.11.0
 
 ### Changed
